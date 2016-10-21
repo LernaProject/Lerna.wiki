@@ -18,10 +18,9 @@
 
     sudo apt-get install postgresql-server-dev-9.4 postgresql-9.4 git mercurial screen graphviz
 
-Пока все это грузится, открываем второй терминал и ставим следующие питоньи пакеты:
+Пока все это грузится, открываем второй терминал и ставим питоньи пакеты (этой же командой можно обновлять установленные пакеты до актуальных для проекта или докачивать недостающие):
 
-    sudo pip3 install Django PyYAML Pygments psycopg2 pytz \
-    django-ajax-selects django-debug-toolbar bpython pgcli
+    sudo pip3 install -r requirements.txt --upgrade
 
 ---
 
